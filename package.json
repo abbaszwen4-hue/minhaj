@@ -1,0 +1,18 @@
+{
+  "name": "minhaj",
+  "version": "1.0.0",
+  "description": "تطبيق لإدارة اليوم والتعلّم والعادات — يعمل بلا إنترنت وبلا حساب",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "serve": "python3 serve.py 8123",
+    "build": "python3 build.py",
+    "icons": "python3 make_icons.py",
+    "test": "node test/engine.test.mjs && node test/ui.test.mjs",
+    "test:engine": "node test/engine.test.mjs",
+    "test:ui": "node test/ui.test.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^27.0.0"
+  }
+}
